@@ -1,0 +1,16 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <title>Mixed-script fallback fixture</title>
+    <style type="text/css">
+        @page { size: A4; margin: 24mm; }
+        body { font-family: "Noto Sans"; }
+        h1 { font-size: 18pt; font-weight: normal; }
+        .mixed { font-size: 16pt; font-family: "Noto Sans", "Noto Sans SC", "Noto Sans Arabic", "Noto Sans KR"; }
+    </style>
+</head>
+<body>
+<h1>Mixed scripts in one element</h1>
+<p id="mixed" class="mixed">START | 简体中文测试 | السلام عليكم | 한글 테스트 | END</p>
+<p id="numbers" class="mixed">ORDER | 欢迎 | باللغة 123 العربية | 한국어 | FINISH</p>
+</body>
+</html>

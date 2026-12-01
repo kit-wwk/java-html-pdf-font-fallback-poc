@@ -1,0 +1,3 @@
+Mixed scripts in one element
+START |  |  |   | END简体中文测试 السلام عليكم 한글 테스트
+ORDER |  |  |  | FINISH欢迎 باللغة 123 العربية 한국어
