@@ -1,5 +1,7 @@
 # Flying Saucer: mixed-script HTML-to-PDF POC
 
+**Looking for native fallback without editing XHTML?** [See the 10.8.0 vs R8 version matrix](docs/native-version-matrix.md). Neither passed. The older visual workaround below is separate.
+
 Reproduces a font fallback failure when one XHTML element contains Latin, Simplified Chinese, Arabic, and Korean. The baseline and workaround both use **Flying Saucer 10.2.0 with OpenPDF**. Rendering is Java-only; no browser, Chromium, or runtime font service. All content is synthetic.
 
 | Baseline: one CSS font-family list | Workaround: one explicit font per inline run |

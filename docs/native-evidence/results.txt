@@ -1,0 +1,20 @@
+fs-10.8.0-unchanged.pdf: SC=false Arabic letters=0 KR=false
+Mixed scripts in one element
+START | | | | END
+ORDER | | 123 | | FINISH
+fs-10.8.0-control.pdf: SC=true Arabic letters=11 KR=true
+Font registration controls (not a proposed template
+change)
+简体中文测试
+مكيلع مالسلا
+한글 테스트
+fs-r8-unchanged.pdf: SC=false Arabic letters=0 KR=false
+Mixed scripts in one element
+START | | | | END
+ORDER | | 123 | | FINISH
+fs-r8-control.pdf: SC=true Arabic letters=11 KR=true
+Font registration controls (not a proposed template
+change)
+简体中文测试
+مكيلع مالسلا
+한글 테스트
