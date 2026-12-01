@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>Synthetic pagination comparison</title>
+<style type="text/css">
+@page {
+  size: A5 portrait;
+  margin: 17mm 12mm 16mm;
+  @top-center { content: element(reportHeader); }
+  @bottom-center { content: "PAGE-" counter(page) "-OF-" counter(pages); font: 9pt sans-serif; }
+}
+body { margin: 0; font: 10pt "Noto Sans", sans-serif; color: #132843; }
+.running-header { position: running(reportHeader); text-align: center; font: 10pt sans-serif; }
+.break-before { page-break-before: always; }
+.break-after { page-break-after: always; }
+table { width: 100%; border-spacing: 0; -fs-table-paginate: paginate; }
+thead { display: table-header-group; }
+th, td { border: 1px solid #58758f; padding: 4pt; vertical-align: top; }
+th { background: #dce8f0; text-align: left; }
+.index { width: 23%; }
+tr { page-break-inside: avoid; }
+.keep-with-next { page-break-after: avoid; }
+.mixed { font-family: "Noto Sans", "Noto Sans SC", "Noto Sans Arabic", "Noto Sans KR", sans-serif; }
+h1 { margin: 0 0 7pt; font-size: 14pt; }
+</style></head>
+<body>
+<div class="running-header">PINNED-REPORT-HEADER</div>
+<h1>INTRO-ONLY</h1>
+<p>Control page before the forced page break.</p>
+<div class="break-before">
+<h1>TABLE-SECTION-START</h1>
+<table>
+  <thead><tr><th class="index">ROW-ID</th><th>PINNED-TABLE-HEADER</th></tr></thead>
+  <tbody><tr><td>ROW-01</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-02</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-03</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-04</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-05</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-06</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-07</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-08</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-09</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-10</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-11</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-12</td><td><span class="mixed">Mixed row with enough text to wrap. 简体中文 العربية 123 اختبار 한국어. Second segment to exercise the line break: 简体中文 العربية 456 اختبار 한국어. END-MIXED.</span></td></tr></tbody>
+  <tbody><tr><td>ROW-13</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-14</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-15</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-16</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-17</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-18</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-19</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody class="keep-with-next"><tr><td>ROW-20</td><td>Keep pair A. This text makes the row taller for pagination.<br />Pair detail line.<br />Pair end.</td></tr></tbody>
+  <tbody><tr><td>ROW-21</td><td>Keep pair B. This text makes the row taller for pagination.<br />Pair detail line.<br />Pair end.</td></tr></tbody>
+  <tbody><tr><td>ROW-22</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-23</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-24</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-25</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-26</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-27</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-28</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-29</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-30</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-31</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-32</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-33</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-34</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-35</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-36</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-37</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+  <tbody><tr><td>ROW-38</td><td>Baseline row with synthetic data. No customer information.</td></tr></tbody>
+</table>
+</div>
+<div class="break-before break-after"><h1>BREAK-AFTER-CONTROL</h1></div>
+<div><h1>END-SECTION</h1><p>Must begin on a new page after the preceding control.</p></div>
+</body>
+</html>

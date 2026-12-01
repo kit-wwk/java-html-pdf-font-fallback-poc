@@ -1,0 +1,44 @@
+
+01-openhtmltopdf-default.pdf: 7 pages
+  P1 rows=-–- tableHeader=false reportHeader=true footer=true
+  P2 rows=1–11 tableHeader=true reportHeader=true footer=true
+  P3 rows=12–19 tableHeader=true reportHeader=true footer=true
+  P4 rows=20–30 tableHeader=true reportHeader=true footer=true
+  P5 rows=31–38 tableHeader=true reportHeader=true footer=true
+  P6 rows=-–- tableHeader=false reportHeader=true footer=true
+  P7 rows=-–- tableHeader=false reportHeader=true footer=true
+  anchors intro=[1] tableStart=[2] breakAfterControl=[6] end=[7]
+  breaks=true rowIDsExactlyOnceAndCorrectPageSequence=true PDFKitExtractionOrder=false tableHeaderOnEveryTablePage=true pageHeaderAndFooter=true pairSamePage=true mixedRowEndFound=false mixedCJK=true extractedArabicLetters=26
+
+02-openhtmltopdf-icu.pdf: 7 pages
+  P1 rows=-–- tableHeader=false reportHeader=true footer=true
+  P2 rows=1–11 tableHeader=true reportHeader=true footer=true
+  P3 rows=12–21 tableHeader=true reportHeader=true footer=true
+  P4 rows=22–33 tableHeader=true reportHeader=true footer=true
+  P5 rows=34–38 tableHeader=true reportHeader=true footer=true
+  P6 rows=-–- tableHeader=false reportHeader=true footer=true
+  P7 rows=-–- tableHeader=false reportHeader=true footer=true
+  anchors intro=[1] tableStart=[2] breakAfterControl=[6] end=[7]
+  breaks=true rowIDsExactlyOnceAndCorrectPageSequence=true PDFKitExtractionOrder=false tableHeaderOnEveryTablePage=true pageHeaderAndFooter=true pairSamePage=true mixedRowEndFound=true mixedCJK=true extractedArabicLetters=26
+
+fs-10.8.0.pdf: 7 pages
+  P1 rows=-–- tableHeader=false reportHeader=true footer=true
+  P2 rows=1–10 tableHeader=true reportHeader=true footer=true
+  P3 rows=11–19 tableHeader=true reportHeader=true footer=true
+  P4 rows=20–29 tableHeader=false reportHeader=true footer=true
+  P5 rows=30–38 tableHeader=true reportHeader=true footer=true
+  P6 rows=-–- tableHeader=false reportHeader=true footer=true
+  P7 rows=-–- tableHeader=false reportHeader=true footer=true
+  anchors intro=[1] tableStart=[2] breakAfterControl=[6] end=[7]
+  breaks=true rowIDsExactlyOnceAndCorrectPageSequence=true PDFKitExtractionOrder=true tableHeaderOnEveryTablePage=false pageHeaderAndFooter=true pairSamePage=true mixedRowEndFound=true mixedCJK=false extractedArabicLetters=0
+
+fs-r8.pdf: 7 pages
+  P1 rows=-–- tableHeader=false reportHeader=true footer=true
+  P2 rows=1–10 tableHeader=true reportHeader=true footer=true
+  P3 rows=11–19 tableHeader=true reportHeader=true footer=true
+  P4 rows=20–29 tableHeader=false reportHeader=true footer=true
+  P5 rows=30–38 tableHeader=true reportHeader=true footer=true
+  P6 rows=-–- tableHeader=false reportHeader=true footer=true
+  P7 rows=-–- tableHeader=false reportHeader=true footer=true
+  anchors intro=[1] tableStart=[2] breakAfterControl=[6] end=[7]
+  breaks=true rowIDsExactlyOnceAndCorrectPageSequence=true PDFKitExtractionOrder=true tableHeaderOnEveryTablePage=false pageHeaderAndFooter=true pairSamePage=true mixedRowEndFound=true mixedCJK=false extractedArabicLetters=0
