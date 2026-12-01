@@ -1,0 +1,10 @@
+01-openhtmltopdf-default.pdf: CJK=true Arabic first phrase=false second phrase=false Arabic letters=24 Latin and digits=true
+Mixed scripts in one element
+START | 简体中文测试 | مكيلع مالسلا | 한글 테스트 | END
+ORDER | 欢迎 | ةيبرعلا 123 ةغللاب | 한국어 | FINISH
+02-openhtmltopdf-icu.pdf: CJK=true Arabic first phrase=true second phrase=false Arabic letters=24 Latin and digits=true
+Mixed scripts in one element
+START | 简体中文测试 | ﺍﻟﺴﻼﻡ ﻋﻠﻴﻜﻢ | 한글 테스트 | END
+123
+ﺑﺎﻟﻠﻐﺔ | ORDER | 欢迎
+한국어 | FINISH | ﺍﻟﻌﺮﺑﻴﺔ
